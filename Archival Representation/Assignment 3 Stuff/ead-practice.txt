@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<ead-practice xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <record>
+       <LocatorNumber>CAC_CC_109_2_1_1</LocatorNumber>
+       <BoxNumber>25</BoxNumber>
+       <ComponentLevel>series</ComponentLevel>
+       <Level1Title>Practice Set</Level1Title> 
+       <Date>1945-1976</Date> 
+       <Quantity>1</Quantity>
+       <ScopeNote>This seres contains materials to practice using the oXygen program to create an EAD.</ScopeNote>
+    </record>
+    <record>
+       <LocatorNumber>CAC_CC_109_2_1_1</LocatorNumber>
+       <BoxNumber>25</BoxNumber>
+       <ComponentLevel>item</ComponentLevel>
+       <Level1Title>Dewey Bartlett in senate</Level1Title> 
+       <Date>1972</Date> 
+       <Quantity>1</Quantity>
+       <ScopeNote>Image of former Oklahoma governor Dewey Bartlett in his senate office, black and white.</ScopeNote>
+    </record>
+    <record>
+       <LocatorNumber>CAC_CC_109_2_1_1</LocatorNumber>
+       <BoxNumber>25</BoxNumber>
+       <ComponentLevel>item</ComponentLevel>
+       <Level1Title>Dewey Bartlett at desk</Level1Title> 
+       <Date>1976</Date> 
+       <Quantity>1</Quantity>
+       <ScopeNote>Image of former Oklahoma governor Dewey Bartlett sitting at a desk, color.</ScopeNote>
+    </record>
+    <record>
+       <LocatorNumber>CAC_CC_109_2_1_1</LocatorNumber>
+       <BoxNumber>25</BoxNumber>
+       <ComponentLevel>item</ComponentLevel>
+       <Level1Title>Letter to Helen G Douglas 1</Level1Title> 
+       <Date>4/22/1945</Date> 
+       <Quantity>1</Quantity>
+       <ScopeNote>Personal correspondence between Helen G Douglas and the creator, who signs the letter as 'Hick.'</ScopeNote>
+    </record>
+    <record>
+       <LocatorNumber>CAC_CC_109_2_1_1</LocatorNumber>
+       <BoxNumber>25</BoxNumber>
+       <ComponentLevel>item</ComponentLevel>
+       <Level1Title>Letter to Helen G Douglas 2</Level1Title> 
+       <Date>12/11/1945</Date> 
+       <Quantity>1</Quantity>
+       <ScopeNote>Personal correspendence between Helen G Douglas and presumably 'Hick,' although this correspondence is not signed by the creator.</ScopeNote>
+    </record>
+    <record>
+       <LocatorNumber>CAC_CC_109_2_1_1</LocatorNumber>
+       <BoxNumber>25</BoxNumber>
+       <ComponentLevel>item</ComponentLevel>
+       <Level1Title>Letter to Helen G Douglas 3</Level1Title> 
+       <Date>4/17/1945</Date> 
+       <Quantity>1</Quantity>
+       <ScopeNote>Personal Correspendence between Helen G Douglas and 'Hick,' although in this instance the creator signs it as 'H.'</ScopeNote>
+    </record> 
+</ead-practice>

@@ -1,0 +1,1555 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Author>Barbre, Kaydra S.</Author>
+  <LastAuthor>Barbre, Kaydra S.</LastAuthor>
+  <Created>2024-05-24T02:55:45Z</Created>
+  <LastSaved>2024-06-11T01:08:43Z</LastSaved>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>15840</WindowHeight>
+  <WindowWidth>29040</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s16">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+  </Style>
+  <Style ss:ID="s41">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Font ss:FontName="Calibri" x:CharSet="1" x:Family="Swiss"/>
+   <Interior ss:Color="#D9D9D9" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s42">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="3"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:CharSet="1" x:Family="Swiss"/>
+   <Interior ss:Color="#D9D9D9" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s43">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Font ss:FontName="Calibri" x:CharSet="1" x:Family="Swiss"/>
+   <Interior ss:Color="#D9D9D9" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s44">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:CharSet="1" x:Family="Swiss" ss:Bold="1"/>
+   <Interior ss:Color="#D0D0D0" ss:Pattern="Solid"/>
+  </Style>
+  <Style ss:ID="s45">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:CharSet="1" x:Family="Swiss" ss:Bold="1"/>
+   <Interior ss:Color="#D0D0D0" ss:Pattern="Solid"/>
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s46">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="3"/>
+   </Borders>
+   <Font ss:FontName="Calibri" x:CharSet="1" x:Family="Swiss" ss:Bold="1"/>
+  </Style>
+  <Style ss:ID="s47">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+   <Font ss:FontName="Calibri" x:CharSet="1" x:Family="Swiss" ss:Size="11"/>
+  </Style>
+  <Style ss:ID="s48">
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+  </Style>
+  <Style ss:ID="s49">
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1" ss:Italic="1" ss:Underline="Single"/>
+  </Style>
+  <Style ss:ID="s50">
+   <NumberFormat ss:Format="@"/>
+  </Style>
+  <Style ss:ID="s51">
+   <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Sheet1">
+  <Table ss:ExpandedColumnCount="49" ss:ExpandedRowCount="43" x:FullColumns="1"
+   x:FullRows="1" ss:DefaultRowHeight="14.5">
+   <Column ss:AutoFitWidth="0" ss:Width="108.5"/>
+   <Column ss:AutoFitWidth="0" ss:Width="78.5"/>
+   <Column ss:AutoFitWidth="0" ss:Width="343.5"/>
+   <Column ss:AutoFitWidth="0" ss:Width="132.5"/>
+   <Column ss:Index="8" ss:AutoFitWidth="0" ss:Width="58.5"/>
+   <Column ss:Width="55.5"/>
+   <Column ss:Index="11" ss:AutoFitWidth="0" ss:Width="54"/>
+   <Column ss:AutoFitWidth="0" ss:Width="53.5" ss:Span="1"/>
+   <Column ss:Index="14" ss:AutoFitWidth="0" ss:Width="65.5"/>
+   <Column ss:AutoFitWidth="0" ss:Width="79"/>
+   <Column ss:AutoFitWidth="0" ss:Width="55"/>
+   <Column ss:AutoFitWidth="0" ss:Width="56.5"/>
+   <Column ss:AutoFitWidth="0" ss:Width="57"/>
+   <Column ss:AutoFitWidth="0" ss:Width="58.5"/>
+   <Column ss:AutoFitWidth="0" ss:Width="55"/>
+   <Column ss:AutoFitWidth="0" ss:Width="57"/>
+   <Column ss:AutoFitWidth="0" ss:Width="53.5" ss:Span="1"/>
+   <Column ss:Index="28" ss:AutoFitWidth="0" ss:Width="154"/>
+   <Column ss:Index="30" ss:AutoFitWidth="0" ss:Width="198"/>
+   <Column ss:Index="35" ss:AutoFitWidth="0" ss:Width="242.5"/>
+   <Column ss:Index="38" ss:AutoFitWidth="0" ss:Width="90"/>
+   <Column ss:Index="44" ss:AutoFitWidth="0" ss:Width="169"/>
+   <Row ss:Height="40.5" ss:StyleID="s16">
+    <Cell ss:StyleID="s41"><Data ss:Type="String">hierarchy</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">level</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">title</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">unit_id</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">l_lang</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">p_langmaterial</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">dates_label</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="String">begin</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="String">end</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">date_type</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="String">expression</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">portion</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">number</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">extent_type</Data></Cell>
+    <Cell ss:StyleID="s42"><Data ss:Type="String">dimensions</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">portion_2</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">cont_instance_type</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">type_1</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="String">indicator_1</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="String">type_2</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="String">indicator_2</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">type_3</Data></Cell>
+    <Cell ss:StyleID="s43"><Data ss:Type="String">indicator_3</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">people_agent_header_1</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">people_agent_role_1</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">people_agent_header_2</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">people_agent_role_2</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">subject_1_term</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">subject_1_type</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">subject_1_source</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">subject_2_record_id</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">subject_2_term</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">subject_2_type</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">subject_2_source</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">n_arrangement</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">p_arrangement</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">l_arrangement</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">n_bioghist</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">p_bioghist</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">l_bioghist</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">n_physloc</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">p_physloc</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">l_physloc</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">n_processinfo</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">p_processinfo</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">l_processinfo</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">n_scopecontent</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">p_scopecontent</Data></Cell>
+    <Cell ss:StyleID="s41"><Data ss:Type="String">l_scopecontent</Data></Cell>
+   </Row>
+   <Row ss:Height="66" ss:StyleID="s47">
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Hierarchical Relationship</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Description Level</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Title</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Component Unique Identifier</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Language</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Publish?</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Date(1) Label</Data></Cell>
+    <Cell ss:StyleID="s45"><Data ss:Type="String">Date(1) Begin</Data></Cell>
+    <Cell ss:StyleID="s45"><Data ss:Type="String">Date(1) end</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Date(1) Type</Data></Cell>
+    <Cell ss:StyleID="s45"><Data ss:Type="String">Date(1) expression</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Extent portion</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Extent number</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Extent type: cubic feet, cds, etc.</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Dimensions (in)</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Extent portion(2)</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Container Instance Type</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Top Container type</Data></Cell>
+    <Cell ss:StyleID="s45"><Data ss:Type="String">Top Container [indicator]</Data></Cell>
+    <Cell ss:StyleID="s45"><Data ss:Type="String">Child type</Data></Cell>
+    <Cell ss:StyleID="s45"><Data ss:Type="String">Child indicator</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Grandchild type</Data></Cell>
+    <Cell ss:StyleID="s45"><Data ss:Type="String">Grandchild indicator</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Agent(1) header string</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Agent(1) Role</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Agent(2) header string</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Agent(2) Role</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Subject (1) Term</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Subject (1) Type</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Subject (1) Source</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Subject (2) Record ID</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Subject (2) Term</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Subject (2) Type</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Subject (2) Source</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Arrangement</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Publish Arrangement?</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Label Arrangement</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Biography/History</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Publish Biographical History?</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Label Biographical History</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Physical Location</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Publish Physical Location?</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Label Physical Location</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Processing Information</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Publish Process Info?</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Label Processing Information</Data></Cell>
+    <Cell ss:StyleID="s44"><Data ss:Type="String">Scope and Contents</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="String">Publish Scope and contents?</Data></Cell>
+    <Cell ss:StyleID="s46"><Data ss:Type="String">Label Scope and Contents</Data></Cell>
+   </Row>
+   <Row ss:Height="72.5">
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Collection</Data></Cell>
+    <Cell ss:StyleID="s49"><Data ss:Type="String">Jack Putnam Collection</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">0.63</Data></Cell>
+    <Cell><Data ss:Type="String">linear feet </Data></Cell>
+    <Cell ss:Index="23" ss:StyleID="s50"/>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="35" ss:StyleID="s51"><Data ss:Type="String">Series in this collection are still somewhat based on the file naming organization they were presented in, and further organized into subseries and files based on their themes and characteristics which researchers may be interested in. </Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="38"><Data ss:Type="String">None available</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="44"><Data ss:Type="String">Photographs are sorted based on theme of the images (family/military/correspondance/informational) and their function in daily life.</Data></Cell>
+    <Cell><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Series</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="String">Printed Photographs</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">12</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"/>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="35" ss:StyleID="s51"/>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">Sub-series</Data></Cell>
+    <Cell><Data ss:Type="String">Morgan Brothers/Family</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.1</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">9</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"/>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">File</Data></Cell>
+    <Cell><Data ss:Type="String">Portraits</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.1.1</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"/>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Father and son with cigars (Morganbrothers001)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.1.1.001</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell><Data ss:Type="String">3.447x5.347</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0001</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Older and younger brothers (Morgan brothers002)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.1.1.002</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell><Data ss:Type="String">3.5x5.457</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0002</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Brother with chair (Morganbrothers004)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.1.1.003</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell><Data ss:Type="String">3.383x5.388</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0003</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Teenager in suit (Morganbrothers006)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.1.1.004</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell><Data ss:Type="String">3.613x5.483</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0004</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Young man posing on chair (Morganbrothers 007)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.1.1.005</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell><Data ss:Type="String">3.5x4.823</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0005</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Smiling brother (Morganbrothers008)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.1.1.006</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell><Data ss:Type="String">3.447x5.43</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0006</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Man in suit (Morganbrothers009)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.1.1.007</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell><Data ss:Type="String">3.53x5.457</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0007</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">File</Data></Cell>
+    <Cell><Data ss:Type="String">Military</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.1.2</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"/>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Brothers posing (Morganbrothers003)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.1.2.001</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell><Data ss:Type="String">3.43x5.378</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0008</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Standing in uniform (Morganbrothers005)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.1.2.002</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell><Data ss:Type="String">3.583x5.457</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0009</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">Sub-series</Data></Cell>
+    <Cell><Data ss:Type="String">Antique Cameras </Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.2</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"/>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Blair Stereo and ICA (studiopics1)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.2.001</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell><Data ss:Type="String">4.15x4.285</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0010</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Anthony, Lizar Stereo, Fallowfield (studiopics2)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.2.002</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell><Data ss:Type="String">4.15x4.285</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0011</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">4_antique_cameras_on_shelf (studiopics3)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.1.2.003</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">photographs</Data></Cell>
+    <Cell><Data ss:Type="String">4.15x4.285</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">3</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0012</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Series</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="String">Cards and Pictures</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.2</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">items</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"/>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">File</Data></Cell>
+    <Cell><Data ss:Type="String">Cards  </Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.2.1</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">item </Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"/>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Birthday Greetings (joansdrawer001)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.2.1.001</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">item</Data></Cell>
+    <Cell><Data ss:Type="String">3.505x5.378</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0013</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Best Wishes (Joansdrawer002) </Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.2.1.002</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">item</Data></Cell>
+    <Cell><Data ss:Type="String">5.572x3.475</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0014</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Birthday Wishes (Joansdrawer003) </Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.2.1.003</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">item</Data></Cell>
+    <Cell><Data ss:Type="String">5.572x3.425</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0015</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Happy Birthday (Joansdrawer006) </Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.2.1.004</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">item</Data></Cell>
+    <Cell><Data ss:Type="String">5.572x3.623</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0016</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">To my Valentine (Joansdrawer007) </Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.2.1.005</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">item</Data></Cell>
+    <Cell><Data ss:Type="String">5.572x3.623</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0017</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">File</Data></Cell>
+    <Cell><Data ss:Type="String">Cartoons </Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.2.2</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">item</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"/>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Wishing well (Joansdrawer004) </Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.2.2.001</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1950-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1950-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">item</Data></Cell>
+    <Cell><Data ss:Type="String">5.572x3.523</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0018</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Clothes Line (Joansdrawer 005) </Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.2.2.002</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1950-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1950-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">item</Data></Cell>
+    <Cell><Data ss:Type="String">5.572x3.623</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0019</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">Series</Data></Cell>
+    <Cell ss:StyleID="s48"><Data ss:Type="String">Manuscripts </Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1850-01-01</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1960-12-31</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1850-1960</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">10</Data></Cell>
+    <Cell><Data ss:Type="String">items</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"/>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">File</Data></Cell>
+    <Cell><Data ss:Type="String">Programs</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3.1</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1902-09-23</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1916-03-29</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive </Data></Cell>
+    <Cell><Data ss:Type="String">1900-1920</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">2</Data></Cell>
+    <Cell><Data ss:Type="String">pages</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"/>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">The American Red Cross Bag Sale and Mi-Careme Ball exterior (Docs_001)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3.1.001</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1916-03-29</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1916-03-29</Data></Cell>
+    <Cell><Data ss:Type="String">single</Data></Cell>
+    <Cell><Data ss:Type="String">1900-1920</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">pages</Data></Cell>
+    <Cell><Data ss:Type="String">9.715x5.997</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0020</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">The American Red Cross Bag Sale and Mi-Careme Ball interior (Docs_002)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3.1.002</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1916-03-29</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1916-03-29</Data></Cell>
+    <Cell><Data ss:Type="String">single</Data></Cell>
+    <Cell><Data ss:Type="String">1900-1920</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">pages</Data></Cell>
+    <Cell><Data ss:Type="String">11.875x9.715</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">6</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0021</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">4</Data></Cell>
+    <Cell><Data ss:Type="String">File</Data></Cell>
+    <Cell><Data ss:Type="String">Invitations</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3.2</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1902-09-23</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1916-03-29</Data></Cell>
+    <Cell><Data ss:Type="String">inclusive</Data></Cell>
+    <Cell><Data ss:Type="String">1900-1920</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">8</Data></Cell>
+    <Cell><Data ss:Type="String">pages</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"/>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Reeside, Congressional Club (Docs_003)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3.2.001</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1916-01-10</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1916-01-10</Data></Cell>
+    <Cell><Data ss:Type="String">single</Data></Cell>
+    <Cell><Data ss:Type="String">1900-1920</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">pages</Data></Cell>
+    <Cell><Data ss:Type="String">5.895x3.732</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0022</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">The Debutantes, Congressional Club 1 (Docs_004)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3.2.002</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1914-02-19</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1914-02-19</Data></Cell>
+    <Cell><Data ss:Type="String">single</Data></Cell>
+    <Cell><Data ss:Type="String">1900-1920</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">pages</Data></Cell>
+    <Cell><Data ss:Type="String">5.778x3.765</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0023</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">The Debutantes, Congressional Club 2 (Docs_005)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3.2.003</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1914-02-19</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1914-02-19</Data></Cell>
+    <Cell><Data ss:Type="String">single</Data></Cell>
+    <Cell><Data ss:Type="String">1900-1920</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">pages</Data></Cell>
+    <Cell><Data ss:Type="String">5.273x3.327</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0024</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Morgane, Mrs. Paul reception (Docs_006)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3.2.004</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1916-01-12</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1916-01-12</Data></Cell>
+    <Cell><Data ss:Type="String">single</Data></Cell>
+    <Cell><Data ss:Type="String">1900-1920</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">pages</Data></Cell>
+    <Cell><Data ss:Type="String">5.812x3.9</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0025</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">American Red Cross Mi-Careme Ball (Docs_007)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3.2.005</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1916-03-29</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1916-03-29</Data></Cell>
+    <Cell><Data ss:Type="String">single</Data></Cell>
+    <Cell><Data ss:Type="String">1900-1920</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">pages</Data></Cell>
+    <Cell><Data ss:Type="String">5.442x4.32</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0026</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Morgan, Corcoran Gallery of Art (Docs_008)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3.2.006</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1910-12-12</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1910-12-12</Data></Cell>
+    <Cell><Data ss:Type="String">single</Data></Cell>
+    <Cell><Data ss:Type="String">1900-1920</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">pages</Data></Cell>
+    <Cell><Data ss:Type="String">4.77x2.975</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0027</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Corcoran Gallery of Art, Contemporary American Oil Paintings (Docs_009)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3.2.007</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1910-12-12</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1910-12-12</Data></Cell>
+    <Cell><Data ss:Type="String">single</Data></Cell>
+    <Cell><Data ss:Type="String">1900-1920</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">pages</Data></Cell>
+    <Cell><Data ss:Type="String">6.853x4.622</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0028</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="Number">5</Data></Cell>
+    <Cell><Data ss:Type="String">Item </Data></Cell>
+    <Cell><Data ss:Type="String">Keys, Hill's Addition (Docs_010)</Data></Cell>
+    <Cell><Data ss:Type="String">JPC.2018.080.3.2.008</Data></Cell>
+    <Cell><Data ss:Type="String">en</Data></Cell>
+    <Cell><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell><Data ss:Type="String">Creation</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1902-09-23</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">1902-09-23</Data></Cell>
+    <Cell><Data ss:Type="String">single</Data></Cell>
+    <Cell><Data ss:Type="String">1900-1920</Data></Cell>
+    <Cell><Data ss:Type="String">Whole</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">pages</Data></Cell>
+    <Cell><Data ss:Type="String">5.643x6.723</Data></Cell>
+    <Cell ss:Index="18"><Data ss:Type="String">Box</Data></Cell>
+    <Cell><Data ss:Type="Number">1</Data></Cell>
+    <Cell><Data ss:Type="String">Folder</Data></Cell>
+    <Cell><Data ss:Type="Number">7</Data></Cell>
+    <Cell><Data ss:Type="String">JPEG</Data></Cell>
+    <Cell ss:StyleID="s50"><Data ss:Type="String">0029</Data></Cell>
+    <Cell ss:Index="28"><Data ss:Type="String">Personal effects of Jack Putnam</Data></Cell>
+    <Cell><Data ss:Type="String">topical</Data></Cell>
+    <Cell><Data ss:Type="String">Library of Congress Subject Headings</Data></Cell>
+    <Cell ss:Index="36"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="39"><Data ss:Type="Boolean">1</Data></Cell>
+    <Cell ss:Index="42"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="45"><Data ss:Type="Boolean">0</Data></Cell>
+    <Cell ss:Index="48"><Data ss:Type="String">TRUE </Data></Cell>
+    <Cell><Data ss:Type="String">Scope and Contents</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Margin="0.3"/>
+    <Footer x:Margin="0.3"/>
+    <PageMargins x:Bottom="0.75" x:Left="0.7" x:Right="0.7" x:Top="0.75"/>
+   </PageSetup>
+   <Print>
+    <ValidPrinterInfo/>
+    <HorizontalResolution>600</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+   </Print>
+   <Zoom>60</Zoom>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>3</ActiveRow>
+     <ActiveCol>21</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>
